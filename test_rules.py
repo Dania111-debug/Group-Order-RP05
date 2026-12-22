@@ -4,10 +4,14 @@ from rules import can_create, order_status
 
 # can_create(people, total_sar) -> True or False
 LIMIT_CASES = [
+((2, 100), True),   # TC1: Minimum people
+((1, 100), False),  # TC2: Below minimum people
 ]
 
 # order_status(total_sar) -> "ready" or "on_hold"
 SPECIAL_CASES = [
+((99,), "on_hold"),  # TC3: Below minimum amount
+((100,), "ready"),   # TC4: Exactly minimum amount
 ]
 
 
