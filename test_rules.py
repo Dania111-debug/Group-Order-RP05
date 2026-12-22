@@ -10,6 +10,8 @@ LIMIT_CASES = [
 
 # order_status(total_sar) -> "ready" or "on_hold"
 SPECIAL_CASES = [
+    ((99,), "on_hold"),
+    ((100,), "ready"),
 ]
 
 
