@@ -4,6 +4,8 @@ from rules import can_create, order_status
 
 # can_create(people, total_sar) -> True or False
 LIMIT_CASES = [
+    ((2, 100), True),
+    ((2, 99), False),
 ]
 
 # order_status(total_sar) -> "ready" or "on_hold"
